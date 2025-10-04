@@ -1,0 +1,17 @@
+[project]
+name = "airahman"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=0.3.27",
+    "langchain-community>=0.3.30",
+    "langchain-core>=0.3.78",
+    "langchain-groq>=0.3.8",
+    "music21>=9.7.1",
+    "python-dotenv>=1.1.1",
+    "scipy>=1.16.2",
+    "streamlit>=1.50.0",
+    "synthesizer>=0.2.0",
+]
